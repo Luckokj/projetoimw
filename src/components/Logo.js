@@ -1,4 +1,4 @@
-import { View, StyleSheet, Image, Text, source} from 'react-native';
+import { View, StyleSheet, Image, Text } from 'react-native';
 
 const Logo = ({
  titulo,
@@ -8,7 +8,7 @@ const Logo = ({
 return(
 
 <View style={estilos.container}>       
-    <Image style={estilos.logo} source={require('./assets/logo/logo.png')} />
+    <Image style={estilos.logo} source={require('../../assets/logo/logo.png')} />
       <Text style={estilos.titulo}>{titulo}</Text>
       <Text style={estilos.subtitulo}>{subtitulo}</Text>
 </View>

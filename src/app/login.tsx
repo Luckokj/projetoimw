@@ -10,7 +10,7 @@ import estilos from '../styles/styles';
 import Logo from '../components/Logo';
 import Botao from '../components/Botao';
 
-export default function login() {
+export default function Login() {
   return (
     <SafeAreaView style={estilos.container}>
       <Logo
@@ -20,7 +20,7 @@ export default function login() {
       <View style={estilos.inputContainer}>
         <Image
           style={estilos.iconeEmail}
-          source={require('./assets/logo/email.png')}
+          source={require('../../assets/logo/email.png')}
         />
         <TextInput
           style={estilos.input}
@@ -31,7 +31,7 @@ export default function login() {
       <View style={estilos.inputContainer}>
         <Image
           style={estilos.icone}
-          source={require('./assets/logo/cadeado.png')}
+          source={require('../../assets/logo/cadeado.png')}
         />
         <TextInput
           style={estilos.input}
